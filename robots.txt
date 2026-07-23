@@ -1,0 +1,5 @@
+Sitemap: https://covidrationnel.be/sitemap.xml
+Sitemap: https://covidrationnel.be/news-sitemap.xml
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
